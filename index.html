@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year 2026! ✨</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="canvas-container">
+        <canvas id="fireworks-canvas"></canvas>
+    </div>
+
+    <div class="main-container">
+        <section class="hero-section" id="hero">
+            <h1 id="main-title">HAPPY NEW YEAR</h1>
+            <p class="countdown-text" id="tagline">Celebrating a magnificent transition into 2026</p>
+
+            <div class="btn-container">
+                <button class="btn btn-primary" id="celebrate-btn">Launch Fireworks 🎆</button>
+                <button class="btn btn-secondary" id="read-letter-btn">Read My Letter ✉️</button>
+                <button class="btn btn-secondary" id="view-wishes-btn">View Wishes 🌟</button>
+                <button class="btn btn-accent" id="make-wish-btn">Make a Wish ✨</button>
+            </div>
+        </section>
+
+        <!-- Wish Wall Section -->
+        <section class="wish-wall-section hidden" id="wish-wall-container">
+            <div class="wish-wall-header">
+                <h2>New Year Wish Wall</h2>
+                <p>A collection of dreams and hopes for 2026</p>
+                <button class="btn btn-secondary" id="back-from-wall">Go Back</button>
+            </div>
+            <div class="wish-wall" id="wish-wall">
+                <!-- Wishes will be injected here -->
+            </div>
+        </section>
+
+        <!-- Wish Input Modal -->
+        <div class="modal-overlay hidden" id="wish-modal">
+            <div class="modal-content">
+                <h3>What's your wish for 2026?</h3>
+                <textarea id="wish-input" placeholder="Type your wish here..." maxlength="150"></textarea>
+                <div class="modal-btns">
+                    <button class="btn btn-secondary" id="cancel-wish">Cancel</button>
+                    <button class="btn btn-primary" id="submit-wish">Post Wish</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="letter-container" id="letter">
+            <button class="close-btn" id="close-letter">&times;</button>
+            <div class="letter-content">
+                <h2>Wishing You a Brilliant 2026</h2>
+                <p>As the clock strikes midnight and we step into a new chapter, I wanted to take a moment to wish you
+                    nothing but the best.</p>
+                <p>May this year be filled with growth, joy, and incredible achievements. Let's make every moment count
+                    and turn our dreams into reality.</p>
+                <p>Thank you for being part of this journey. Here's to a year of endless possibilities!</p>
+                <br>
+                <p>With love and excitement,</p>
+                <p><strong>2026 ✨</strong></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Firebase SDKs -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
